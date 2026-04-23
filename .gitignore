@@ -1,0 +1,14 @@
+/target
+Cargo.lock.bak
+
+# Local Miden client state (regenerated on each clean run)
+/store.sqlite3
+/store.sqlite3-journal
+/keystore/
+/accounts.toml
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store

@@ -1,0 +1,28 @@
+[package]
+name        = "miden-mint-burn-demo"
+version     = "0.1.0"
+edition     = "2024"
+default-run = "miden-mint-burn-demo"
+
+[dependencies]
+miden-client              = { version = "0.14", features = ["tonic"] }
+miden-client-sqlite-store = { version = "0.14" }
+miden-standards           = { version = "0.14" }
+
+tokio  = { version = "1.48", features = ["rt-multi-thread", "macros"] }
+rand   = "0.9"
+anyhow = "1.0"
+serde  = { version = "1", features = ["derive"] }
+toml   = "0.8"
+
+[[bin]]
+name = "miden-mint-burn-demo"
+path = "src/main.rs"
+
+[[bin]]
+name = "mint"
+path = "src/bin/mint.rs"
+
+[[bin]]
+name = "burn"
+path = "src/bin/burn.rs"
